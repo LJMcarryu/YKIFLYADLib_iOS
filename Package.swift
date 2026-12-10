@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IFLYADLib",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/youku/IFLYADLib.xcframework.zip",
-            checksum: "76a9b3cf98473ff38de904b8227f998890ac43bb8834b432244a598eb2a3e8f5"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/youku/IFLYADLib.xcframework.zip",
+            checksum: "e7cbe5f09a07e6bfdee87745076942213288674a878d9cc618eefee419626d97"
         ),
         .target(
             name: "IFLYAdResources",
