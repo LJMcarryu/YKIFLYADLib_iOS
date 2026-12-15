@@ -2,7 +2,7 @@
   "podspecDelivery": "tos",
   "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FROZEN",
+  "phase": "CLOSED",
   "version": "6.6.2-beta.1",
   "channel": "youku",
   "repository": "LJMcarryu/YKIFLYADLib_iOS",
@@ -42,5 +42,8 @@
       "sha256": "6f4708118e311f7998d928b113031291f15b11cdc728b17444d31dffc1d68aaf",
       "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/youku/YKIFLYADLib.podspec"
     }
-  ]
+  ],
+  "distributionRevisionId": "8ff370bcc7fbb00573ebf2ac295aec1cee8befb8cfed8caf038ae999c5b67dca",
+  "verifyReceiptSha256": "ccfd75cca3552a138680355426e69f9f4df7e89a9af3d20930177d41737074b7",
+  "tagCommit": "355b16b0cb15930cde97f02444c61b8a7581b1f4"
 }
